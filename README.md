@@ -1,106 +1,79 @@
-# Projeto EPI
+# 🦺 Projeto EPI — Sistema de Controle de Equipamentos de Proteção Individual
 
-Sistema desenvolvido com o objetivo de obter a pontuação para conclusão da matéria de Desenvolvimento de Sistemas do curso técnico da Instituição SENAI.
+Sistema web desenvolvido como parte da disciplina de **Desenvolvimento de Sistemas** no curso técnico do **SENAI**, com o objetivo de aplicar conceitos de backend, banco de dados e geração de relatórios.
 
 ---
 
-## Descrição
+## 📌 Objetivo do Projeto
 
-O **Projeto EPI** é um sistema de controle e emprestimo de EPIs que permite:
+O **Projeto EPI** tem como finalidade gerenciar o empréstimo de Equipamentos de Proteção Individual (EPIs) dentro de uma organização. A aplicação permite:
 
-- Gerenciar equipamentos , colaboradores e emprestimos.
-- Validação no login.
-- Gerar relatório em PDF.
-- Não há validação de sessão, por ser um projeto de curto prazo.
+- 🧑‍🔧 Cadastro e gerenciamento de colaboradores  
+- 🧰 Registro e controle de equipamentos  
+- 🔄 Empréstimos e devoluções de EPIs  
+- 🔐 Validação de login (sem controle de sessão, por ser um projeto de curto prazo)  
+- 🧾 Geração de relatórios em PDF  
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Python 3.14+**  
+- **Django** — Framework web para backend  
+- **SQLite** — Banco de dados leve e embutido  
+- **Git** — Controle de versão  
+- **Bibliotecas auxiliares** — Listadas em `requirements.txt`
 
 ---
 
 ## ⚙️ Pré-requisitos
 
-- Framework Django
-- Bibliotecas instaladas
-- Python 3.13.5 ou superior
-- SQLite
-- Git
+Antes de iniciar, certifique-se de ter instalado:
+
+- Python 3.14 ou superior  
+- PIP (gerenciador de pacotes do Python)
 
 ---
 
-## 📦 Instalação
+## 🚀 Instalação e Execução
 
-### 1. Baixe o repositorio em sua maquina local com git clone.
+1. **Clone o repositório:**
 
-### 2. Acesse o diretório do projeto
+    ```bash
+    git clone https://github.com/dhyonatanfolador/PROJETO_EPI.git
+    ```
 
-### 3. Instale o Django com o comando
+2. **Acesse o diretório do projeto:**
 
-> `pip install django`
+    ```bash
+    cd PROJETO_EPI
+    ```
 
-### 4. Instale as dependencias
+3. **Instale o Django:**
 
-> `pip install -r requirements.txt`
+    ```bash
+    python -m pip install django
+    ```
 
-### 5. Por fim execulte a aplicação
+4. **Instale as dependências:**
 
-> `python manage.py runserver`
+    ```bash
+    python -m pip install -r requirements.txt
+    ```
 
+5. **Execute o servidor local:**
+
+    ```bash
+    python manage.py runserver
+    ```
+
+
+## 🔑 Login e Acesso
+
+```bash
+- Email: admin@gmail.com
+- Senha: 1234
+```
 ---
 
-## Após a instalação, para logar no sistema pode ser utlizado as seguintes credenciais para teste.
-
-Email: admin@admin.com
-Senha: 1234
-
----
-# Casos de uso
----
-
-Diagrama de colaborador:
-
-```mermaid
-graph TD;
-    Menu--> Colaborador;
-    Colaborador --> Criar;
-    Criar --> Salvar;
-    Salvar --> Fim;
-    Colaborador --> Editar;
-    Editar --> Salvar;
-    Colaborador --> Deletar;
-    Deletar --> Fim;
-```
-
-Diagrama de equipamentos:
-
-```mermaid
-graph TD;
-    Menu--> Equipamento;
-    Equipamento --> Criar;
-    Criar --> Salvar;
-    Salvar --> Fim;
-    Equipamento --> Editar;
-    Editar --> Salvar;
-    Equipamento --> Deletar;
-    Deletar --> Fim;
-```
-
-Diagrama de emprestimo:
-
-```mermaid
-graph TD;
-    Menu--> Emprestimo;
-    Emprestimo --> Criar;
-    Criar --> Salvar;
-    Salvar --> Fim;
-    Emprestimo --> Editar;
-    Editar --> Salvar;
-```
-
-Diagrama de relatório:
-
-```mermaid
-graph TD;
-    Menu--> Relatório;
-    Relatório --> Filtrar;
-    Filtrar --> Fim;
-    Filtrar --> Imprimir;
-    Imprimir --> Fim;
-```
+> 💡 Este repositório reúne um projeto colaborativo desenvolvido como parte da conclusão do curso técnico em Desenvolvimento de Sistemas. Nele aplicamos nossos conhecimentos adquiridos ao longo da formação, por meio de um projeto compacto que evidencia as habilidades técnicas e práticas que desenvolvemos durante esse período.
